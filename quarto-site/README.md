@@ -1,6 +1,6 @@
 # BGM Lab website (Quarto)
 
-Styled after the [bgms documentation site](https://bayesian-graphical-modelling-lab.github.io/bgms/).
+[Link](https://bayesiangraphicalmodeling.com/) to the website
 
 ## Preview and build
 
