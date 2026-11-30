@@ -675,12 +675,13 @@ h2.group-label {
   flex: 0 0 90px;
   display: flex;
   justify-content: center;
+  align-items: center;
 }
 
 .software-item .software-logo img {
-  width: 90px;
-  height: auto;
-  align-self: flex-start;
+  width: auto;
+  height: 90px;
+  object-fit:contain;
 }
 
 .software-item .software-logo .bi {

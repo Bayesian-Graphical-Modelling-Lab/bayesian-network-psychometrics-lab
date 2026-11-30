@@ -67,6 +67,16 @@
   orcid: https://orcid.org/0009-0001-8357-7870
   bio: ""
 
+- name: Marie Doubrova
+  role: PhD candidate
+  #affiliation: 
+  group: current
+  #photo: 
+  email: m.doubrova@amsterdamumc.nl
+  #github: 
+  #orcid: 
+  bio: ""
+
 # ------------------------------------------- Affiliated researchers & past members
 
 - name: Johnny van Doorn
@@ -92,11 +102,11 @@
   bio: "I develop methodology for the social and behavioral sciences, with a focus on research infrastructure and statistical methodology. Much of my methodological and applied work is based on a complex systems approach to science. In the Bayesian Graphical Modeling lab I develop models for intensive longitudinal data, extensions of network models, and network mixture models."
 
 - name: Don van den Bergh
-  role: Postdoctoral Researcher
-  affiliation: Psychological Methods, University of Amsterdam
+  role: Assistant Professor
+  affiliation: Tilburg School of Social and Behavioral Sciences, Tilburg University
   group: affiliated
   photo: images/team/don.jpg
-  email: d.vandenbergh@uva.nl
+  email: d.vandenbergh@tilburguniversity.edu
   scholar: https://scholar.google.nl/citations?user=WbbKtuQAAAAJ&hl=en
   github: https://github.com/vandenman
   bio: "My research centers on Bayesian graphical models (mostly the Gaussian graphical model and variants of the Ising model) and general Bayesian inference (e.g., Bayesian regression and ANOVA). I am very interested in Markov chain Monte Carlo methods, especially those that work well with discrete parameters. I also contribute to JASP, an open-source statistical software program."
@@ -123,15 +133,15 @@
   bio: "I studied psychology and mathematics at the University of Amsterdam and did my PhD in developmental psychology there. My expertise is in probability, statistics, networks, causality, and dynamics, with a focus on modelling. I collaborate with different organisations to model processes over time in different kinds of psychopathology."
 
 - name: Sara Keetelaar
-  role: PhD candidate
-  affiliation: Psychological Methods, University of Amsterdam
+  #role: PhD candidate
+  #affiliation: Psychological Methods, University of Amsterdam
   group: affiliated
   photo: images/team/sara.jpg
   github: https://github.com/sarakeetelaar
   bio: ""
 
 - name: Thomas Bastelica
-  role: Clinical psychologist & PhD candidate
+  #role: Clinical psychologist & PhD candidate
   affiliation: Neuroscience Research Center of Lyon (CRNL), PSYR2
   group: affiliated
   photo: images/team/thomas.jpg

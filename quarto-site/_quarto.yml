@@ -29,8 +29,8 @@ website:
         href: publications.qmd
       - text: Software
         href: software.qmd
-      - text: Workshops
-        href: workshops.qmd
+      #- text: Workshops
+      #  href: workshops.qmd
       - text: Projects
         href: projects.qmd
       # Blog & videos: uncomment once there is content.
@@ -49,6 +49,8 @@ website:
     center:
       - text: "News"
         href: news.qmd
+      - text: "Funding"
+        href: funding.qmd
       - text: "Built with Quarto"
         href: https://quarto.org
     right:

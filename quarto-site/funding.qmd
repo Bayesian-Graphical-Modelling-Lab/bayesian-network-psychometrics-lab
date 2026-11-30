@@ -1,0 +1,12 @@
+---
+title: "Funding"
+listing:
+  id: grants
+  contents: data/funding.yml
+  template: templates/funding.ejs
+  sort: false
+  page-size: 500
+---
+
+::: {#grants}
+:::

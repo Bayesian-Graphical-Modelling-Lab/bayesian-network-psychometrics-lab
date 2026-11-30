@@ -17,7 +17,7 @@ quarto render       # builds the site into _site/
 | News items (homepage shows the first five; `news.qmd` shows all) | `data/news.yml` |
 | Publications (Publications page, homepage, tutorial list on Workshops) | `publications.bib` |
 | Team members and their pop-ups | `data/team.yml`, photos in `images/team/` |
-| Grants at the bottom of the homepage | `data/funding.yml` |
+| Grants (Funding page and homepage banner) | `data/funding.yml` |
 | Software, Workshops, Projects | `software.qmd`, `workshops.qmd`, `projects.qmd` |
 
 ### Adding a news item
