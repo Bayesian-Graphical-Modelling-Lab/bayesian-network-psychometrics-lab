@@ -2,9 +2,9 @@ name: Render Quarto site
 
 on:
   push:
-    branches: [quarto-preview]
+    branches: [quarto-redesign]
   pull_request:
-    branches: [quarto-preview]
+    branches: [quarto-redesign]
   workflow_dispatch:
 
 permissions:
