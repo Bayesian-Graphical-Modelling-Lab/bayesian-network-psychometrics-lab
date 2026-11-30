@@ -1,8 +1,9 @@
-# IDEs
-.idea/
+/.quarto/
+/_site/
 
-# Hugo
-/resources/
-public/
-assets/jsconfig.json
+**/*.quarto_ipynb
+
+.DS_Store
+.Rhistory
+
 .Rproj.user
