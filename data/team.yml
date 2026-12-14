@@ -2,7 +2,7 @@
 #
 # group:    current | affiliated   (affiliated = "Affiliated researchers & past members")
 # photo:    path from the site root, e.g. images/team/name.jpg (square-ish, ~600px)
-# email, website, scholar, github, orcid: optional; leave out what you don't have
+# email, website, scholar, github, linkedin, orcid: optional; leave out what you don't have
 # bio:      short personal intro (2-4 sentences, Markdown allowed). Leave empty until written.
 #
 # TODO: positions and order still need to be checked by everyone.
@@ -55,6 +55,7 @@
   group: current
   photo: images/team/emily.jpg
   email: e.j.schutte@uva.nl
+  scholar: https://scholar.google.com/citations?user=ZNTIXgMAAAAJ&hl=en
   bio: ""
 
 - name: Florian Metwaly
@@ -65,17 +66,19 @@
   email: f.j.metwaly@uva.nl
   github: https://github.com/flo1met
   orcid: https://orcid.org/0009-0001-8357-7870
+  scholar: https://scholar.google.de/citations?user=SjTATR4AAAAJ&hl=de
   bio: ""
 
 - name: Marie Doubrova
   role: PhD candidate
-  #affiliation: 
+  affiliation: VU University Medical Center (VUmc)
   group: current
-  #photo: 
+  photo: images/team/marie.jpg
   email: m.doubrova@amsterdamumc.nl
+  linkedin: https://www.linkedin.com/in/marie-doubrova-570363217/
   #github: 
   #orcid: 
-  bio: ""
+  bio: "I am a PhD candidate working with both the MULTINET team at Amsterdam UMC and the Bayesian Graphical Modeling Lab at the University of Amsterdam. I study cancer-related fatigue from a systems perspective, aiming to understand how the interplay between symptoms and clinical factors contributes to fatigue and how these relationships may be linked to patients’ responses to fatigue interventions. To achieve this, I will use Bayesian network models to explore the relationships between fatigue, other symptoms, and clinical factors, as well as how symptom networks relate to intervention outcomes."
 
 # ------------------------------------------- Affiliated researchers & past members
 
@@ -107,6 +110,7 @@
   group: affiliated
   photo: images/team/don.jpg
   email: d.vandenbergh@tilburguniversity.edu
+  website: https://donvandenbergh.com/
   scholar: https://scholar.google.nl/citations?user=WbbKtuQAAAAJ&hl=en
   github: https://github.com/vandenman
   bio: "My research centers on Bayesian graphical models (mostly the Gaussian graphical model and variants of the Ising model) and general Bayesian inference (e.g., Bayesian regression and ANOVA). I am very interested in Markov chain Monte Carlo methods, especially those that work well with discrete parameters. I also contribute to JASP, an open-source statistical software program."
